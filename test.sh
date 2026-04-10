@@ -1,0 +1,19 @@
+kk="tt"
+exp_name="NO"
+
+checkpoint="/home/cvteam2/A-KING/m3ae-main1.2/runs/QSA/model_1model_best_299.pth.tar"
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa
+CUDA_VISIBLE_DEVICES=1 python3 test_18_smu.py  --checkpoint ${checkpoint} --exp_name qsa

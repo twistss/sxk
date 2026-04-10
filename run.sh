@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0 python3 -u train_18.py --missing_combo_mode single --missing_combo_list "0,2" --missing_apply_on_val --batch-size 4 --lr 0.0003 --model_type cnnnet --seed 500 --weight_kl 0.1 --feature_level 2 --epochs 300 --mdp 3 --val 20 --wd 0.0001 --deep_supervised True --patch_shape 128 --exp_name 0,2

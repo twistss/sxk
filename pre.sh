@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0 python3 -u pretrain.py --dataset brats18 --mdp 3 --mask_ratio 0.875 --batch-size 1 --lr 0.0003 --exp_name m3ae_pretrain1.3-1 --resume True
